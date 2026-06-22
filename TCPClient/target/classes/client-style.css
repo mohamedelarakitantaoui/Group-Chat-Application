@@ -1,0 +1,188 @@
+/* ============================================================
+   TCPClient — JavaFX Stylesheet
+   ============================================================ */
+
+.root {
+    -fx-background-color: #1e1e2e;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ---- Login pane ---- */
+#loginPane {
+    -fx-background-color: #181825;
+    -fx-background-radius: 10;
+    -fx-border-color: #313244;
+    -fx-border-radius: 10;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 20, 0, 0, 4);
+}
+
+#loginTitleLabel {
+    -fx-text-fill: #cdd6f4;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+#loginSubLabel {
+    -fx-text-fill: #a6adc8;
+    -fx-font-size: 12px;
+}
+
+#usernameField {
+    -fx-background-color: #1e1e2e;
+    -fx-text-fill: #cdd6f4;
+    -fx-prompt-text-fill: #585b70;
+    -fx-border-color: #313244;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+}
+
+#usernameField:focused {
+    -fx-border-color: #89b4fa;
+}
+
+#connectButton {
+    -fx-background-color: #89b4fa;
+    -fx-text-fill: #1e1e2e;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 6;
+    -fx-padding: 10 0;
+    -fx-cursor: hand;
+}
+
+#connectButton:hover {
+    -fx-background-color: #b4befe;
+}
+
+#readonlyButton {
+    -fx-background-color: transparent;
+    -fx-text-fill: #a6adc8;
+    -fx-border-color: #313244;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 0;
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+}
+
+#readonlyButton:hover {
+    -fx-border-color: #89b4fa;
+    -fx-text-fill: #89b4fa;
+}
+
+/* ---- Chat pane ---- */
+#chatPane {
+    -fx-background-color: #1e1e2e;
+}
+
+/* ---- Header ---- */
+#headerBar {
+    -fx-background-color: #181825;
+    -fx-border-color: transparent transparent #313244 transparent;
+    -fx-padding: 10 16;
+}
+
+#appTitleLabel {
+    -fx-text-fill: #cdd6f4;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+#usernameDisplayLabel {
+    -fx-text-fill: #89b4fa;
+    -fx-font-size: 13px;
+}
+
+#statusCircle {
+    -fx-fill: #a6e3a1;
+    -fx-effect: dropshadow(gaussian, #a6e3a1, 6, 0.5, 0, 0);
+}
+
+#statusLabel {
+    -fx-text-fill: #a6e3a1;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+#readOnlyBadge {
+    -fx-background-color: #f9e2af;
+    -fx-text-fill: #1e1e2e;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-padding: 2 6;
+}
+
+/* ---- Messages area ---- */
+#messagesArea {
+    -fx-background-color: #181825;
+    -fx-text-fill: #cdd6f4;
+    -fx-control-inner-background: #181825;
+    -fx-padding: 10;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-border-color: transparent;
+}
+
+/* ---- Input area ---- */
+#inputBar {
+    -fx-background-color: #181825;
+    -fx-border-color: #313244 transparent transparent transparent;
+    -fx-padding: 10 16;
+}
+
+#messageField {
+    -fx-background-color: #1e1e2e;
+    -fx-text-fill: #cdd6f4;
+    -fx-prompt-text-fill: #585b70;
+    -fx-border-color: #313244;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 8 14;
+    -fx-font-size: 13px;
+}
+
+#messageField:focused {
+    -fx-border-color: #89b4fa;
+}
+
+#messageField:disabled {
+    -fx-opacity: 0.5;
+}
+
+#sendButton {
+    -fx-background-color: #89b4fa;
+    -fx-text-fill: #1e1e2e;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+    -fx-font-size: 13px;
+}
+
+#sendButton:hover {
+    -fx-background-color: #b4befe;
+}
+
+#sendButton:disabled {
+    -fx-opacity: 0.4;
+}
+
+#disconnectButton {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f38ba8;
+    -fx-border-color: #f38ba8;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+}
+
+#disconnectButton:hover {
+    -fx-background-color: rgba(243, 139, 168, 0.1);
+}

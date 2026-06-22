@@ -1,0 +1,95 @@
+/* ============================================================
+   TCPServer — JavaFX Stylesheet
+   ============================================================ */
+
+.root {
+    -fx-background-color: #1e1e2e;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ---- Title bar ---- */
+#titleLabel {
+    -fx-text-fill: #cdd6f4;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 0 4 0;
+}
+
+#subtitleLabel {
+    -fx-text-fill: #a6adc8;
+    -fx-font-size: 12px;
+}
+
+/* ---- Status indicator ---- */
+#statusCircle {
+    -fx-fill: #a6e3a1;
+    -fx-effect: dropshadow(gaussian, #a6e3a1, 8, 0.6, 0, 0);
+}
+
+#statusLabel {
+    -fx-text-fill: #a6e3a1;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* ---- Section labels ---- */
+.section-label {
+    -fx-text-fill: #89b4fa;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 0 2 0;
+}
+
+/* ---- Users ListView ---- */
+#usersListView {
+    -fx-background-color: #181825;
+    -fx-border-color: #313244;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 4;
+}
+
+#usersListView .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #cdd6f4;
+    -fx-padding: 4 8;
+    -fx-font-size: 13px;
+}
+
+#usersListView .list-cell:selected {
+    -fx-background-color: #313244;
+    -fx-background-radius: 4;
+}
+
+/* ---- Log TextArea ---- */
+#logArea {
+    -fx-background-color: #181825;
+    -fx-text-fill: #cdd6f4;
+    -fx-border-color: #313244;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 12px;
+    -fx-control-inner-background: #181825;
+}
+
+/* ---- Divider ---- */
+.separator {
+    -fx-background-color: #313244;
+}
+
+/* ---- Stop button ---- */
+#stopButton {
+    -fx-background-color: #f38ba8;
+    -fx-text-fill: #1e1e2e;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 6 16;
+    -fx-cursor: hand;
+}
+
+#stopButton:hover {
+    -fx-background-color: #eba0ac;
+}

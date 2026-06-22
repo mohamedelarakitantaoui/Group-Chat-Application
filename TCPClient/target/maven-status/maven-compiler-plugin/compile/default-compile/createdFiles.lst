@@ -1,0 +1,3 @@
+com\groupchat\client\app\TCPClient.class
+com\groupchat\client\view\ClientView.class
+com\groupchat\client\model\ClientModel.class
